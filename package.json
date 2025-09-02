@@ -1,0 +1,35 @@
+{
+  "name": "launcher_app",
+  "version": "1.0.0",
+  "main": "server.js",
+  "bin": "server.js",
+  "scripts": {
+    "build": "pkg . --targets node18-win-x64 --output launcher_app.exe",
+    "dev": "nodemon --ext js,html server.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "child_process": "^1.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "fs-extra": "^11.3.1",
+    "multer": "^2.0.2",
+    "nodemon": "^3.1.10",
+    "ps-tree": "^1.2.0",
+    "socket.io": "^4.8.1",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "pkg": {
+    "assets": [
+      "images/*",
+      "views/*",
+      "public/*",
+      "config/*",
+      "*.json"
+    ]
+  }
+}

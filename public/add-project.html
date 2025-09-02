@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>
+        <a href="javascript:void(0)" class="logo">
+          <img src="../images/logo-dark.png" class="max-w-full" alt="logo" />
+        </a>
+      </h2>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="/index.html"><img src="../images/icon_home.svg" width="24" alt="launcher"/> Launcher</a></li>
+          <li class="active"><a href="/add-project.html"><img src="../images/icon_plus.svg" width="24" alt="add project"/> Add Project</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <h1 class="page-title">Add New Project</h1>
+      <form id="addProjectForm" class="project-form" enctype="multipart/form-data">
+        <div class="form-group">
+          <label for="projectName">Project Name</label>
+          <input type="text" id="projectName" name="name" placeholder="Project Name" required />
+        </div>
+        <!-- <input type="text" name="exec" placeholder="Executable Path (e.g., E:/Projects/MyProj/MyProj.exe)" required /> -->
+         <div class="form-group">
+          <label for="execPath">Executable Path</label>
+          <div class="exec-path-container">
+            <input type="text" id="execPath" name="exec" placeholder="Executable Path (e.g., E:/Projects/MyProj/MyProj.exe)" required />
+            <button type="button" id="browseExec" class="browse-btn">Browse</button>
+            <input type="file" id="execFilePicker" style="display: none;" accept=".exe" />
+          </div>
+        </div>
+        <!-- <select name="project_type">
+          <option value="local">Local</option>
+          <option value="cloud">Cloud</option>
+        </select> -->
+        <div class="form-group">
+          <span class="label">Project Type</span>
+          <div class="radio-group">
+            <label class="radio-custom" for="projectLocal">
+              <input type="radio" id="projectLocal" name="project_type" value="local" />
+              <span class="radio-mark"></span>
+              Local
+            </label>
+
+            <label class="radio-custom" for="projectCloud">
+              <input type="radio" name="project_type" id="projectCloud" value="cloud" />
+              <span class="radio-mark"></span>
+              Cloud
+            </label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="imageUpload">Upload Image</label>
+          <input  type="file" id="imageUpload" name="image" accept=".jpg,.jpeg,.png" required />
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="submit-btn">Add Project</button>
+        </div>
+      </form>
+
+      <div id="projectList" class="project-list"></div>
+      <div id="copying-popup" class="popup-overlay" style="display:none;">
+        <div class="popup-content">
+          <p id="copying-text"></p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="add-project.js"></script>
+</body>
+</html>

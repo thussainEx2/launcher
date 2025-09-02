@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Stirling",
+    "exec": "https://share.arcware.cloud/v1/share-bec4983a-ea8f-4732-af5c-4578aeb2b3b6",
+    "project_type": "cloud",
+    "image": "/images/Stirling.png",
+    "port": 8100,
+    "sport": 8888,
+    "sfport": 8690
+  },
+  {
+    "name": "Test report",
+    "exec": "https://share.arcware.cloud/v1/share-4ce0a5e5-c009-4f15-8ffb-ffdfa65c2a56",
+    "project_type": "cloud",
+    "image": "/images/Test report.png",
+    "port": 8101,
+    "sport": 8889,
+    "sfport": 8691
+  }
+]
